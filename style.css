@@ -1,0 +1,162 @@
+/* === General === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hanken Grotesk", sans-serif;
+  background-color: hsl(221, 100%, 96%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === Card === */
+.card {
+  background-color: white;
+  border-radius: 25px;
+  display: flex;
+  overflow: hidden;
+  max-width: 700px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* === Left Side: Result === */
+.result {
+  flex: 1;
+  background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  color: white;
+  text-align: center;
+  padding: 2.5rem 2rem;
+  border-radius: 25px;
+}
+
+.result h2 {
+  color: hsl(241, 100%, 89%);
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.score-circle {
+  background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.score-circle p {
+  color: hsl(241, 100%, 85%);
+  font-weight: 700;
+}
+
+.result h3 {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.result-text {
+  color: hsl(241, 100%, 90%);
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+/* === Right Side: Summary === */
+.summary {
+  flex: 1;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.summary h2 {
+  color: hsl(224, 30%, 27%);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.summary ul {
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item p span {
+  color: hsl(224, 30%, 27%);
+}
+
+.item.reaction {
+  background-color: hsla(0, 100%, 67%, 0.1);
+  color: hsl(0, 100%, 67%);
+}
+
+.item.memory {
+  background-color: hsla(39, 100%, 56%, 0.1);
+  color: hsl(39, 100%, 56%);
+}
+
+.item.verbal {
+  background-color: hsla(166, 100%, 37%, 0.1);
+  color: hsl(166, 100%, 37%);
+}
+
+.item.visual {
+  background-color: hsla(234, 85%, 45%, 0.1);
+  color: hsl(234, 85%, 45%);
+}
+
+button {
+  background-color: hsl(224, 30%, 27%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+/* === Responsive === */
+@media (max-width: 650px) {
+  .card {
+    flex-direction: column;
+    margin: 1rem;
+  }
+
+  .result {
+    border-radius: 0 0 25px 25px;
+  }
+}
